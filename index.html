@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<title>Smart Water Pipeline Monitoring System</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<div class="header">
+    <h1>Smart Water Pipeline Monitoring System</h1>
+    <p>Government Pipeline Monitoring Dashboard</p>
+</div>
+
+<!-- DASHBOARD -->
+
+<div class="dashboard">
+
+    <!-- LEFT SENSOR PANEL -->
+
+    <div class="sensor-panel">
+
+        <div class="card">
+            <h3>Water Speed</h3>
+            <p id="speed">--</p>
+        </div>
+
+        <div class="card">
+            <h3>Ground Moisture</h3>
+            <p id="moisture">--</p>
+        </div>
+
+        <div class="card">
+            <h3>Pipeline Pressure</h3>
+            <p id="pressure">--</p>
+        </div>
+
+        <div class="card">
+            <h3>Pipe Vibration</h3>
+            <p id="vibration">--</p>
+        </div>
+
+        <div class="card">
+            <h3>Pipeline Status</h3>
+            <p id="status">Waiting</p>
+        </div>
+
+    </div>
+
+
+    <!-- RIGHT MAIN PANEL -->
+
+    <div class="main-panel">
+
+        <!-- GRAPH -->
+
+        <div class="graph-panel">
+
+            <h2>Water Speed Monitoring</h2>
+
+            <canvas id="flowChart"></canvas>
+
+        </div>
+
+
+        <!-- ALERT BOX -->
+
+        <div class="alert-box">
+
+            <h2>🚨 System Alert</h2>
+
+            <p id="alert">No leakage detected.</p>
+
+        </div>
+
+
+        <!-- SENSOR TABLE -->
+
+        <div class="table-box">
+
+            <h2>Pipeline Sensor Data</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Sensor ID</th>
+                        <th>Water Speed</th>
+                        <th>Moisture</th>
+                        <th>Pressure</th>
+                        <th>Vibration</th>
+                        <th>Status</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>P001</td>
+                        <td id="t_speed">--</td>
+                        <td id="t_moisture">--</td>
+                        <td id="t_pressure">--</td>
+                        <td id="t_vibration">--</td>
+                        <td id="t_status">Waiting</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
