@@ -39,7 +39,7 @@ const flowChart = new Chart(ctx, {
 
 async function generateSensorData(){
 
-    const response = await fetch("https://YOUR-RENDER-URL.onrender.com/sensor-data")
+    const response = await fetch("https://backend-fsav.onrender.com/sensor-data")
     const data = await response.json()
 
     let speed = data.water_speed
